@@ -1,0 +1,50 @@
+﻿{
+  "version": "1.0",
+  "branchId": "b30a79e3-cc32-4611-83ab-569aadf785cd",
+  "branchName": "main",
+  "repositoryName": "trying to catch the bag",
+  "exportedAt": "2026-05-19T11:42:40.5935166Z",
+  "objectTypes": [
+    {
+      "id": "54117a4e-5cfc-4131-bc0a-f15a2a64f28d",
+      "code": "LENGTH111",
+      "name": "Диаметр",
+      "description": "1qa",
+      "category": "string",
+      "parentId": null,
+      "parent": null,
+      "children": null,
+      "iconId": null,
+      "icon": null,
+      "isAbstract": true,
+      "createdAt": "2026-05-19T11:42:04.988702Z",
+      "updatedAt": "2026-05-19T11:42:04.99109Z",
+      "parameters": null,
+      "referencedByParameters": null,
+      "branchId": "b30a79e3-cc32-4611-83ab-569aadf785cd",
+      "branch": null
+    },
+    {
+      "id": "1371fa85-0e6d-4cdf-8a34-47043553bd6b",
+      "code": "CODE-TEST-FIXED",
+      "name": "Диаметр1",
+      "description": "11111111111",
+      "category": "nsnsnns",
+      "parentId": "54117a4e-5cfc-4131-bc0a-f15a2a64f28d",
+      "parent": null,
+      "children": null,
+      "iconId": null,
+      "icon": null,
+      "isAbstract": false,
+      "createdAt": "2026-05-19T11:42:26.293372Z",
+      "updatedAt": "2026-05-19T11:42:26.295739Z",
+      "parameters": null,
+      "referencedByParameters": null,
+      "branchId": "b30a79e3-cc32-4611-83ab-569aadf785cd",
+      "branch": null
+    }
+  ],
+  "typeParameters": [],
+  "units": [],
+  "images": []
+}
